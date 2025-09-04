@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>biodata_dan_feedback.html</title>
+</head>
+<body>
+    <h1>Biodata Saya</h1>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Nama</th>
+            <td>Febryned Nazwa Fridayrica</td>
+        </tr>
+        <tr>
+            <th>Tempat/Tanggal Lahir</th>
+            <td>Nganjuk, 20 Februari 2009</td>
+        </tr>
+        <tr>
+            <th>Alamat</th>
+            <td>DS.Sukomoro, KEC. Sukomoro, NGANJUK</td>
+        </tr>
+        <tr>
+            <th>No. Telepon</th>
+            <td>+62 897-0849-332</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h1>Formulir Feedback</h1>
+    <form>
+        <label for="nama">Nama Lengkap:</label><br>
+        <input type="text" id="nama" name="nama"><br><br>
+
+        <label for="email">Alamat Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="komentar">Komentar/Saran Anda:</label><br>
+        <textarea id="komentar" name="komentar" rows="4" cols="40"></textarea><br><br>
+
+        <p>Apakah Anda puas dengan materi ini?</p>
+        <input type="radio" id="ya" name="puas" value="Ya">
+        <label for="ya">Ya</label><br>
+        <input type="radio" id="tidak" name="puas" value="Tidak">
+        <label for="tidak">Tidak</label><br><br>
+
+        <p>Topik yang ingin dipelajari selanjutnya:</p>
+        <input type="checkbox" id="html" name="topik" value="HTML">
+        <label for="html">HTML</label><br>
+        <input type="checkbox" id="css" name="topik" value="CSS">
+        <label for="css">CSS</label><br>
+        <input type="checkbox" id="javascript" name="topik" value="JavaScript">
+        <label for="javascript">JavaScript</label><br><br>
+
+         <button type="submit">Kirim Feedback</button>
+    </form>
+</body>
+</html>
